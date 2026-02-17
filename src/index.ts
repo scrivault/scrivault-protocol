@@ -15,3 +15,14 @@ export type { EncryptResult } from './encryption.js'
 
 // Hashing
 export { hashDocument, hashDocumentHex } from './hash.js'
+
+// Key Exchange
+export {
+  generateKeypair,
+  publicKeyFromPrivate,
+  sealForRecipient,
+  unsealWithKeypair,
+  encryptPrivateKey,
+  decryptPrivateKey,
+} from './keyexchange.js'
+export type { Keypair } from './keyexchange.js'
